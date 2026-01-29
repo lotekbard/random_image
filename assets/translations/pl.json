@@ -1,0 +1,25 @@
+{
+  "appName": "Mobile Engineer Assignment",
+  "another": "Inny",
+  "loading": "Ładowanie...",
+  "noInternet": "Brak połączenia z Internetem",
+  "error": "Error",
+  "warning": "Ostrzeżenie",
+  "unexpectedError": "Wystąpił nieoczekiwany błąd.",
+  "noImage": "Brak obrazu",
+  "noInternetDetected": "Wykryto brak połączenia z Internetem...",
+  "semantics": {
+    "anotherButtonHint": "Stuknij, aby załadować inne zdjęcie",
+    "anotherButtonLabel": "Przycisk Inne Zdjęcie",
+    "anotherButtonLoadingLabel": "Przycisk Inne Zdjęcie w stanie ładowania",
+    "imageLabel": "Losowe zdjęcie z Internetu",
+    "imagePlaceholderLabel": "Zastępcze miejsce dla losowego obrazu",
+    "imageLoadingPlaceholderLabel": "Zastępcze miejsce ładowania dla losowego obrazu pokazujące wskaźnik ładowania",
+    "imageErrorPlaceholderLabel": "Zastępcze miejsce błędu dla losowego obrazu pokazujące ikonę obrazu błędu",
+    "noInternetLabel": "Wskaźnik braku połączenia z Internetem",
+    "errorSnackBarLabel": "Error SnackBar",
+    "warningSnackBarLabel": "Pasek ostrzeżeń",
+    "closeButtonLabel": "Przycisk Zamknij",
+    "closeButtonHint": "Stuknij, aby zamknąć snackbar"
+  }
+}

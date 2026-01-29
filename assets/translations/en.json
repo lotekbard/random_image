@@ -1,0 +1,26 @@
+{
+  "appName": "Mobile Engineer Assignment",
+  "another": "Another",
+  "loading": "Loading...",
+  "noInternet": "No Internet Connection",
+  "retrying": "Retrying...",
+  "error": "Error",
+  "warning": "Warning",
+  "unexpectedError": "An unexpected error occurred.",
+  "noImage": "No image",
+  "noInternetDetected": "No internet connection detected...",
+  "semantics": {
+    "anotherButtonHint": "Tap to load another image",
+    "anotherButtonLabel": "Another Image Button",
+    "anotherButtonLoadingLabel": "Another Image Button in loading state",
+    "imageLabel": "Random Image from the Internet",
+    "imagePlaceholderLabel": "Placeholder for Random Image",
+    "imageLoadingPlaceholderLabel": "Loading Placeholder for Random Image showing loading spinner",
+    "imageErrorPlaceholderLabel": "Error Placeholder for Random Image showing error image icon",
+    "noInternetLabel": "No Internet Connection Indicator",
+    "errorSnackBarLabel": "Error Snackbar",
+    "warningSnackBarLabel": "Warning Snackbar",
+    "closeButtonLabel": "Close Button",
+    "closeButtonHint": "Tap to close the snackbar"
+  }
+}

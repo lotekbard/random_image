@@ -7,6 +7,11 @@
 .buildlog/
 .history
 
+# macOS - Resource fork and Finder metadata files created while copying
+._*
+.DS_Store
+.AppleDouble
+.LSOverride
 
 
 # Flutter repo-specific
